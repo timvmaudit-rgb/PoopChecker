@@ -1,0 +1,6 @@
+{
+  "name": "PoopCheck",
+  "description": "Analyze city bench proximity to trash bins and rank them by risk levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
